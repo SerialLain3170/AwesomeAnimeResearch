@@ -874,6 +874,7 @@ Summary of github or other types of projects that are related to anime or manga 
 
     - [jerryli27/AniSeg](https://github.com/jerryli27/AniSeg)
     - [zymk9/Yet-Another-Anime-Segmenter](https://github.com/zymk9/Yet-Another-Anime-Segmenter)
+    - [OmniShotCut: temporal segmentation of anime videos into shots](https://github.com/UVA-Computer-Vision-Lab/OmniShotCut)
     </details>
 
   - <details>
