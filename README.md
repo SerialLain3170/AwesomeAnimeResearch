@@ -40,6 +40,7 @@ For the **2D cartoon video** research, please refer to [🚀 Awesome-Animation-R
 
       | **Year** | **Conference / Journal** | **Title** | **Links** |
       | ---- | ---- | ---- | ---- | 
+      | 2026 | arXiv | [ANIMACT: What Breaks When Characters Meet? A Capability Taxonomy for Multi-Reference Animated Video Generation](https://arxiv.org/pdf/2612.13992) | [Code (unofficial)](https://github.com/binghaoxiaoha/animact-eval) |
       | 2026 | arXiv | [AnimationBench: Are Video Models Good at Character-Centric Animation?](https://arxiv.org/pdf/2604.15299) | [Github](https://github.com/VideoVerses/AnimationBench) |
   </details>
 
