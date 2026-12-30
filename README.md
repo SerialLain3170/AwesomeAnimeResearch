@@ -887,6 +887,12 @@ Summary of github or other types of projects that are related to anime or manga 
       - [Anime Face Detector using mmdet and mmpose](https://github.com/hysts/anime-face-detector)
     </details>
 
+  - <details>
+      <summary>Manga Translation</summary>
+
+      - [Willtoon: translate and re-letter comic pages on your own PC](https://github.com/willtoon-app/willtoon)
+    </details>
+
 
 ### Venues
 
